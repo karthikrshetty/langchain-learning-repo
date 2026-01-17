@@ -17,7 +17,7 @@ This repository contains code examples exploring LangChain concepts and patterns
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/langchain-ollama.git
+git clone https://github.com/karthikrshetty/langchain-learning-repo.git
 cd langchain-ollama
 
 # Create virtual environment
